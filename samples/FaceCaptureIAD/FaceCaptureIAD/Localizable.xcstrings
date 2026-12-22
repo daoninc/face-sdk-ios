@@ -1,6 +1,17 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Analyzing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyzing - Keep face centered"
+          }
+        }
+      }
+    },
     "Keep device upright" : {
       "extractionState" : "manual",
       "localizations" : {
