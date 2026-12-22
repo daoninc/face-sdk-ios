@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/daoninc/face-sdk-ios",
       "state" : {
-        "revision" : "3cdc7264767615080030703722013cc8836c712c",
-        "version" : "5.3.175"
+        "revision" : "9d36d9b0b61452b079152952a64950deed31603c",
+        "version" : "5.4.17"
       }
     }
   ],
